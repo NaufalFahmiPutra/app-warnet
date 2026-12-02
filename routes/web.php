@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TopupController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
@@ -22,6 +23,9 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/sessions/create', [RentalSessionController::class, 'create'])->name('sessions.create');
     Route::post('/sessions', [RentalSessionController::class, 'store'])->name('sessions.store');
     Route::put('/sessions/{session}/selesai', [RentalSessionController::class, 'selesai'])->name('sessions.selesai');
+    Route::get('/topups', [TopupController::class, 'index'])->name('topups.index');
+    Route::get('/topups/create', [TopupController::class, 'create'])->name('topups.create');
+    Route::post('/topups', [TopupController::class, 'store'])->name('topups.store');
 
     Route::middleware('admin')->group(function () {
         Route::resource('computer-types', ComputerTypeController::class)->except(['show']);
