@@ -17,7 +17,7 @@
         @include('partials.navbar')
     @endauth
 
-    <main class="mx-auto w-full max-w-360 px-4 py-7 sm:px-6 lg:px-10">
+    <main class="page-enter mx-auto w-full max-w-360 px-4 py-7 sm:px-6 lg:px-10">
         @include('partials.alert')
         @yield('content')
     </main>

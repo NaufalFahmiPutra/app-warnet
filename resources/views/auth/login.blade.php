@@ -33,7 +33,7 @@
     </header>
 
     {{-- Konten Utama --}}
-    <main class="flex flex-1 items-center justify-center px-4 py-8 sm:px-8 lg:py-12">
+    <main class="page-enter flex flex-1 items-center justify-center px-4 py-8 sm:px-8 lg:py-12">
         <div class="w-full max-w-xl">
             {{-- Form Login --}}
             <section class="bento-card flex flex-col justify-between rounded-3xl bg-surface p-7 sm:p-10">

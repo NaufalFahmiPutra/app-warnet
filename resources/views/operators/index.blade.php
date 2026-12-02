@@ -143,7 +143,7 @@
                        maxlength="255"
                        required
                        value="{{ old('name', $editingOperator->name ?? '') }}"
-                       placeholder="Contoh: Citra Dewi"
+                       placeholder="Contoh: Naufal Fahmi"
                        class="{{ $errors->has('name') ? 'bento-input-error' : 'bento-input' }} h-12 w-full rounded-2xl px-4 text-sm font-semibold text-ink placeholder:font-normal placeholder:text-ink-muted/70">
                 @error('name')
                     <p class="mt-1.5 text-xs font-semibold text-coral-ink">{{ $message }}</p>
@@ -160,7 +160,7 @@
                        maxlength="255"
                        required
                        value="{{ old('email', $editingOperator->email ?? '') }}"
-                       placeholder="citra.op@warnet.id"
+                       placeholder="naufal.op@gmail.com"
                        class="{{ $errors->has('email') ? 'bento-input-error' : 'bento-input' }} h-12 w-full rounded-2xl px-4 font-mono text-sm font-semibold text-ink placeholder:font-sans placeholder:font-normal placeholder:text-ink-muted/70">
                 @error('email')
                     <p class="mt-1.5 text-xs font-semibold text-coral-ink">{{ $message }}</p>
